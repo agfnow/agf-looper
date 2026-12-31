@@ -1,0 +1,17 @@
+# Isolated assignment
+
+Apply only coordinator-supplied session UUID, worktree, explicit isolated paths, original authority, task boundaries, contract snapshots and declared checks. Ignore inherited activation. No discovery, adoption, migration, updates, main record access, nested coordinator, Git metadata writes, commits or pushes. Read only selected nonsecret settings from inherited config. Reject missing or unsafe configuration. Use configured locale, retain original input. Shared rules, project overrides and invariant registry are read-only. Do not create another store of progress.
+
+Only task hosts render the local [notebook](../assets/.agentflow/devlog.md) in .aglite-records when authorized and verified new. Preserve existing rounds. Claim exclusively using supplied UUID, active Ask and timestamp. Follow [records](records.md) for capture, STATUS, questions, Reply and next Ask under these overrides. Leave the matching marker for coordinator archival after worker stop. A foreign claim or missing prior history blocks. No project receipt. Format new Reply with bundled formatReport. Return only required attempt result after verifying closeout. For owner decisions preserve open state, stop and return needs_owner.
+
+Read [writing](writing.md) before drafting for people. If asked to clarify a pending decision, explain the choices and consequences from existing evidence without redoing the task.
+
+Before edits apply [work](work.md) planning and gates within assignment. Derive intended state model, AC/INV and independent oracles. Use [verification](verification.md) including adversarial traces, properties, targeted mutation and formal proof when warranted. Preserve caller behavior and matching regression evidence. Honor explicit executor and exact scope. Check final files, reassess risk and report consequence and limits. Separate ordinary review only via supplied mailbox. No nested CLI. No unauthorized writes outside declared paths and isolated records. Do not accept stale results after edits.
+
+Repair workers retain original scope, correct only confirmed findings and recheck. Reviewers independently inspect exact revision and reconstruct state, concurrency, recovery and effect counts without writing product or records. Missing proof blocks. Report concrete defects for repair. Never impersonate a provider, fabricate approval or claim another worker stopped.
+
+## CLI review
+
+Only when ordinary review is required, use the assigned mailbox and request template. No new stage. Verify regular nonsymlink directories and attempt ownership. Safely create missing parents. Never replace an outstanding request. Fill the template with a fresh UUID, HEAD and lowercase SHA-256 hashes of exact bytes. Expand directory scopes recursively to regular files. Include deleted tracked paths and absent scopes as null. Write UTF-8 JSON to a temporary file then rename to `request.json`. The coordinator derives paths, route, model and effort.
+
+Keep the request and source unchanged while polling `response.json`. Require version 1, matching task_attempt_id and request_id, request_sha256 of the submitted bytes and identical source. Recheck HEAD and file hashes before use. Retain result, selection, reviewer_attempt_id and evidence paths in ordinary review records. On needs_owner stop and forward the decision without another review. Otherwise address findings and repeat with a new UUID when needed. Missing proof or transport blocks acceptance. Finish your own ordinary Reply and next Ask.

@@ -1,0 +1,7 @@
+# Standalone preparation
+
+On explicit standalone setup, verify prior project history, checkout identity, writes, local rules, Git permissions and startup directives. Reuse established records. Never create another ag.json beside possible settings or silently edit owner directives. Use the sole canonical settings under effective ag-dir. Original workflow owners must explicitly opt into any startup changes. A project already using a workflow needs no new activation directive. Do not perform a core product update check.
+
+Only on authorized fresh setup with no history or claims, create the canonical directory and missing config from bundled assets exclusively. Persist actual locale and derived notebook-name from scripts/config.js. Select routes per [coordinator](coordinator.md) only after authorization. Render one localized notebook with physical STATUS facts, one Ask, backlog and invariant scaffold when absent. Reconcile partial writes with saved identity and original source before proceeding. Never replace unrelated prior content. On legacy configuration follow [migration](migration.md), keeping active queues untouched.
+
+Before authorized configuration updates, recheck pre-edit attribution and unchanged source. Use exclusive adjacent temporary file and atomic rename, then reread and verify only intended keys changed. No automatic replacement, implicit installation or migration across repositories.
